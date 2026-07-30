@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard batch scoring placeholder</title>
+  <desc id="desc">Placeholder for Streamlit batch scoring screenshot.</desc>
+  <rect width="1200" height="675" fill="#f7f9fc"/>
+  <rect x="40" y="40" width="260" height="595" rx="8" fill="#172033"/>
+  <rect x="335" y="70" width="820" height="72" rx="8" fill="#ffffff" stroke="#d7deea"/>
+  <rect x="335" y="174" width="385" height="190" rx="8" fill="#ffffff" stroke="#d7deea"/>
+  <rect x="770" y="174" width="385" height="190" rx="8" fill="#ffffff" stroke="#d7deea"/>
+  <rect x="335" y="400" width="820" height="210" rx="8" fill="#ffffff" stroke="#d7deea"/>
+  <text x="335" y="45" fill="#172033" font-family="Arial, sans-serif" font-size="28" font-weight="700">Batch Scoring</text>
+  <text x="86" y="102" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">AI Fraud Detection</text>
+  <text x="86" y="158" fill="#9fb0c7" font-family="Arial, sans-serif" font-size="18">Upload CSV</text>
+  <text x="86" y="206" fill="#9fb0c7" font-family="Arial, sans-serif" font-size="18">Prediction Distribution</text>
+  <text x="86" y="254" fill="#9fb0c7" font-family="Arial, sans-serif" font-size="18">Curves and Matrix</text>
+  <text x="660" y="112" fill="#536171" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Screenshot Placeholder</text>
+</svg>

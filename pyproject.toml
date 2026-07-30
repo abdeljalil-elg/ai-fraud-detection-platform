@@ -1,0 +1,119 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-fraud-detection-platform"
+version = "0.1.0"
+description = "Production-grade AI fraud detection platform with training, API, dashboard, tracking, and explainability."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Fraud Detection Engineering" }]
+dependencies = [
+  "catboost>=1.2.5",
+  "fastapi>=0.115.0",
+  "joblib>=1.4.2",
+  "lightgbm>=4.5.0",
+  "matplotlib>=3.9.0",
+  "mlflow>=2.14.0",
+  "numpy>=1.26.4",
+  "optuna>=3.6.1",
+  "pandas>=2.2.2",
+  "plotly>=5.22.0",
+  "prometheus-client>=0.20.0",
+  "pydantic>=2.7.4",
+  "pydantic-settings>=2.3.4",
+  "pyjwt>=2.8.0",
+  "python-dotenv>=1.0.1",
+  "python-multipart>=0.0.9",
+  "pyyaml>=6.0.1",
+  "scikit-learn>=1.5.0",
+  "shap>=0.45.1",
+  "sqlalchemy>=2.0.31",
+  "streamlit>=1.36.0",
+  "uvicorn[standard]>=0.30.1",
+  "xgboost>=2.0.3"
+]
+
+[project.optional-dependencies]
+dev = [
+  "black>=24.4.2",
+  "httpx>=0.27.0",
+  "isort>=5.13.2",
+  "mypy>=1.10.1",
+  "pandas-stubs>=2.2.2.240807",
+  "pytest>=8.2.2",
+  "pytest-cov>=5.0.0",
+  "ruff>=0.5.0",
+  "types-PyYAML>=6.0.12.20240311"
+]
+
+[project.scripts]
+fraud-api = "fraud_detection.api.main:run"
+fraud-dashboard = "fraud_detection.dashboard.app:run"
+fraud-train = "fraud_detection.ml.training:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fraud_detection"]
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+src_paths = ["src", "tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "S", "C4", "SIM", "RET", "ARG", "PTH"]
+ignore = [
+  "S101",
+  "S608",
+  "B008"
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101", "ARG001"]
+"scripts/**/*.py" = ["S101"]
+
+[tool.mypy]
+python_version = "3.12"
+plugins = ["pydantic.mypy"]
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_any_generics = false
+ignore_missing_imports = true
+strict_optional = true
+packages = ["fraud_detection"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "--cov=fraud_detection --cov-report=term-missing --cov-fail-under=90"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+branch = true
+source = ["src/fraud_detection"]
+omit = [
+  "src/fraud_detection/__main__.py",
+  "src/fraud_detection/api/main.py",
+  "src/fraud_detection/dashboard/*",
+  "src/fraud_detection/ml/training.py"
+]
+
+[tool.coverage.report]
+show_missing = true
+exclude_lines = [
+  "if __name__ == .__main__.:",
+  "if TYPE_CHECKING:",
+  "pragma: no cover"
+]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Model analytics placeholder</title>
+  <desc id="desc">Placeholder for model analytics screenshot.</desc>
+  <rect width="1200" height="675" fill="#fbfaf7"/>
+  <rect x="55" y="55" width="250" height="140" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <rect x="335" y="55" width="250" height="140" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <rect x="615" y="55" width="250" height="140" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <rect x="895" y="55" width="250" height="140" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <rect x="55" y="235" width="520" height="370" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <rect x="625" y="235" width="520" height="370" rx="8" fill="#ffffff" stroke="#ded8ca"/>
+  <text x="180" y="132" fill="#2d2a22" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Model</text>
+  <text x="460" y="132" fill="#2d2a22" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Version</text>
+  <text x="740" y="132" fill="#2d2a22" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">ROC AUC</text>
+  <text x="1020" y="132" fill="#2d2a22" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Avg Precision</text>
+  <text x="315" y="430" fill="#746b59" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">Feature Importance</text>
+  <text x="885" y="430" fill="#746b59" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">Model Comparison</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Online prediction placeholder</title>
+  <desc id="desc">Placeholder for online transaction scoring screenshot.</desc>
+  <rect width="1200" height="675" fill="#f8fbf9"/>
+  <rect x="60" y="70" width="1080" height="96" rx="8" fill="#ffffff" stroke="#d8e4dc"/>
+  <rect x="60" y="210" width="520" height="385" rx="8" fill="#ffffff" stroke="#d8e4dc"/>
+  <rect x="620" y="210" width="520" height="175" rx="8" fill="#ffffff" stroke="#d8e4dc"/>
+  <rect x="620" y="420" width="520" height="175" rx="8" fill="#ffffff" stroke="#d8e4dc"/>
+  <text x="90" y="126" fill="#153326" font-family="Arial, sans-serif" font-size="30" font-weight="700">Online Prediction</text>
+  <text x="320" y="410" fill="#61766c" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Transaction JSON</text>
+  <text x="880" y="300" fill="#61766c" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Fraud Probability</text>
+  <text x="880" y="510" fill="#61766c" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">SHAP Explanation</text>
+</svg>

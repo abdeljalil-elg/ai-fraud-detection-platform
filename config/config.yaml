@@ -1,0 +1,38 @@
+app_name: AI Fraud Detection Platform
+environment: local
+log_level: INFO
+
+database:
+  url: sqlite:///./fraud_detection.db
+  echo: false
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  jwt_secret_key: change-this-secret-in-production
+  jwt_algorithm: HS256
+  access_token_expire_minutes: 60
+  username: admin
+  password: change-me
+
+ml:
+  target_column: is_fraud
+  model_dir: ./models
+  random_state: 42
+  test_size: 0.2
+  cv_folds: 5
+  optimize_trials: 25
+  scoring: average_precision
+  missing_threshold: 0.4
+  outlier_iqr_multiplier: 1.5
+  high_risk_countries:
+    - NG
+    - RU
+    - KP
+    - IR
+    - SY
+
+mlflow:
+  tracking_uri: file:./mlruns
+  experiment_name: ai-fraud-detection
+  enabled: true

@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    image: ai-fraud-detection-platform:latest
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./mlruns:/app/mlruns
+      - ./fraud_detection.db:/app/fraud_detection.db
+    command: uvicorn fraud_detection.api.main:create_app --factory --host 0.0.0.0 --port 8000
+
+  dashboard:
+    build: .
+    image: ai-fraud-detection-platform:latest
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models
+      - ./reports:/app/reports
+    command: streamlit run src/fraud_detection/dashboard/app.py --server.address 0.0.0.0
+    depends_on:
+      - api
